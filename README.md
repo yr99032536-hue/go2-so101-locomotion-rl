@@ -1,24 +1,23 @@
-# Go2 + Reversed SO101 Locomotion RL
+# Go2 + Reversed SO101 보행 강화학습
 
-Unitree Go2에 reversed SO101 7DOF 팔을 장착한 구성의 보행 강화학습 기록 저장소입니다.
+Unitree Go2에 reversed SO101 7관절 팔을 장착하고 진행한 **보행 강화학습 전용 기록**입니다.
 
-텔레오퍼레이션 코드와 분리하여 다음 내용을 관리합니다.
+## 현재 보존 모델
 
-- 평지 보행 기준점 `model_7000.pt`
-- standing/walking 혼합학습 실패 기준선 `Model A 10999`
-- PPO 학습 조건과 보상 설정
-- 체크포인트 SHA-256과 검증 결과
-- 전진·후진·횡이동·yaw·zero-command 정지 QA 기준
-
-## 체크포인트 문서
-
-- [Model 7000 및 Model A 10999 상세 기록](docs/checkpoints/model-7000-and-model-a-10999.md)
-
-## 체크포인트 상태
-
-| 모델 | 상태 | 용도 |
+| 모델 | 결과 | 한 줄 설명 |
 |---|---|---|
-| Model 7000 | 승인 | 평지 보행 배포 및 후속 warm-start 기준점 |
-| Model A 10999 | 실패 (`FAILED_STANDING_STABILITY`) | 정지 떨림·드리프트 회귀시험 기준선 |
+| **Model 7000** | 성공 | 평지에서 전진·후진·좌우 이동이 가능한 기본 보행 모델 |
+| **Model A 10999** | **실패** | 전진은 가능하지만 멈췄을 때 다리가 계속 떨리고 뒤로 밀림 |
 
-체크포인트 바이너리는 저장소에 포함하지 않습니다. 문서에 기록된 SHA-256을 모델 식별 기준으로 사용합니다.
+## 모델별 기록
+
+1. [Model 7000 — 성공한 평지 보행 모델](docs/checkpoints/model-7000.md)
+2. [Model A 10999 — 실패한 정지·보행 혼합 모델](docs/checkpoints/model-a-10999-failed.md)
+3. [두 모델 비교표](docs/checkpoints/model-7000-and-model-a-10999.md)
+
+## 중요한 결론
+
+- 실제 보행에 사용할 기준 모델은 **Model 7000**입니다.
+- **Model A 10999는 실패 모델**이며 성공 모델로 배포하지 않습니다.
+- Model A 10999는 “어떤 학습 조건에서 정지 떨림이 생겼는지” 비교하기 위한 자료로만 보존합니다.
+- 모델 파일은 GitHub에 올리지 않았으며 문서의 SHA-256 값으로 정확한 파일을 구분합니다.
