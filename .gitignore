@@ -1,0 +1,11 @@
+# Checkpoints and exported policies are identified by hashes in docs, not committed.
+*.pt
+*.pth
+*.onnx
+
+# Training outputs
+logs/
+outputs/
+runs/
+__pycache__/
+*.pyc
