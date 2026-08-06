@@ -14,6 +14,7 @@ Unitree Go2에 reversed SO101 7관절 팔을 장착하고 진행한 **보행 강
 1. [Model 7000 — 성공한 평지 보행 모델](docs/checkpoints/model-7000.md)
 2. [Model A 10999 — 실패한 정지·보행 혼합 모델](docs/checkpoints/model-a-10999-failed.md)
 3. [두 모델 비교표](docs/checkpoints/model-7000-and-model-a-10999.md)
+4. [Model A 10999 정지 떨림 재현 영상](docs/assets/model-a-10999-standing-jitter.webm)
 
 ## 중요한 결론
 
