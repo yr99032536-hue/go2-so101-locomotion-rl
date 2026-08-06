@@ -17,7 +17,7 @@ Unitree Go2에 reversed SO101 7관절 팔을 장착하고 진행한 **보행 강
 
 ## Model A 10999 실패 영상
 
-![Model A 10999 정지 중 다리 떨림 실패 재현](docs/assets/model-a-10999-standing-jitter.gif)
+https://github.com/user-attachments/assets/b73831ca-4d64-4d4d-b075-c02437d0d937
 ## 중요한 결론
 
 - 실제 보행에 사용할 기준 모델은 **Model 7000**입니다.

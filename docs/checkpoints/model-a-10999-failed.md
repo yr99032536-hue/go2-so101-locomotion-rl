@@ -10,7 +10,7 @@
 
 ## 실패 재현 영상
 
-![Model A 10999 정지 중 다리 떨림 실패 재현](../assets/model-a-10999-standing-jitter.gif)
+https://github.com/user-attachments/assets/b73831ca-4d64-4d4d-b075-c02437d0d937
 
 | 항목 | 값 |
 |---|---|
