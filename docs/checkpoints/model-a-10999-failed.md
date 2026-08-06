@@ -10,7 +10,7 @@
 
 ## 실패 재현 영상
 
-[Model A 10999 정지 떨림 영상 보기 또는 다운로드](../assets/model-a-10999-standing-jitter.webm)
+![Model A 10999 정지 중 다리 떨림 실패 재현](../assets/model-a-10999-standing-jitter.gif)
 
 | 항목 | 값 |
 |---|---|
