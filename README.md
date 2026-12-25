@@ -23,9 +23,9 @@
 
 ## 영상을 비교하는 방법
 
-[![Model 7000의 평지 보행과 Model A 10999의 정지 중 다리 떨림](docs/media/go2-walking-and-stop.webp)](https://github.com/yr99032536-hue/go2-so101-locomotion-rl/raw/refs/heads/main/docs/media/go2-walking-and-stop.mp4)
+[![Model 7000의 평지 보행과 Model A 10999의 정지 중 다리 떨림](docs/media/go2-walking-and-stop.webp)](https://www.youtube.com/watch?v=e-ggLn_MawE)
 
-**[보행과 정지 비교 영상 내려받기 · MP4, 36초](https://github.com/yr99032536-hue/go2-so101-locomotion-rl/raw/refs/heads/main/docs/media/go2-walking-and-stop.mp4)**
+**[YouTube에서 보기 · 36초](https://www.youtube.com/watch?v=e-ggLn_MawE)** · [정지 실패 장면 · 0:22](https://www.youtube.com/watch?v=e-ggLn_MawE&t=22s) · [MP4 내려받기](https://github.com/yr99032536-hue/go2-so101-locomotion-rl/raw/refs/heads/main/docs/media/go2-walking-and-stop.mp4)
 
 처음 22초는 Model 7000에 방향 명령을 준 장면입니다. 이후에는 Model A 10999에 정지 명령을 줬습니다. 바닥의 격자선을 기준으로 발과 몸체가 계속 움직이는지 확인해 보세요.
 
