@@ -30,5 +30,5 @@
 <rect x="660" y="216" width="268" height="144" rx="14" fill="#382D3B" stroke="none" stroke-width="1.5"/>
 <text x="794" y="258" fill="#F6FAFF" text-anchor="middle" font-size="21" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">이동 명령 0</text>
 <text x="794" y="305" fill="#FF928F" text-anchor="middle" font-size="34" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">약 0.72 m</text>
-<text x="794" y="337" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">500스텝 동안 뒤로 밀림</text>
+<text x="794" y="337" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">500스텝 동안 X축 이동</text>
 </svg>
